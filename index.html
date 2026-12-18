@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twork - Fichajes</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+      <h1>Twork</h1>
+      <nav>
+        <ul>
+          <li><a href="#fichar">Fichar</a></li>
+          <li><a href="#informacion">Información</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+        <section id="fichar">
+          <h2>Fichar</h2>
+          <form id="formulario">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required>
+    
+            <label for="empleado">Nº de empleado</label>
+            <input type="number" id="empleado" name="empleado" required>
+
+
+            <label for="departamento">Departamento</label>
+            <select id="departamento" name="departamento" required>
+              <option value="">-- Elige --</option>
+              <option value="oficina">Oficina</option>
+              <option value="almacen">Almacén</option>
+              <option value="tienda">Tienda</option>
+            </select>
+    
+            <fieldset>
+              <legend>Tipo de fichaje</legend>
+              <input type="radio" id="entrada" name="tipo" value="entrada" required>
+              <label for="entrada">Entrada</label>
+              <input type="radio" id="salida" name="tipo" value="salida">
+              <label for="salida">Salida</label>
+            </fieldset>
+    
+            <button type="submit">Fichar</button>
+          </form>
+          <p id="mensaje"></p>
+        </section>
+
+        <section id="informacion">
+            <h2>Información</h2>
+            <img src="assets/oficina.jpg" alt="Oficina de Twork">
+      
+            <h3>Horarios</h3>
+            <table>
+              <thead>
+                <tr><th>Turno</th><th>Horario</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Mañana</td><td>8:00 - 15:00</td></tr>
+                <tr><td>Tarde</td><td>15:00 - 22:00</td></tr>
+              </tbody>
+            </table>
+
+            <h3>Normas</h3>
+            <ul>
+              <li>Ficha al entrar y al salir.</li>
+              <li>Si te olvidas, avisa a tu responsable.</li>
+              <li>No fiches por otro compañero.</li>
+            </ul>
+          </section>
+        </main>
+      
+        <footer>
+          <p>© 2026 Twork</p>
+        </footer>
+      </body>
+      </html>
