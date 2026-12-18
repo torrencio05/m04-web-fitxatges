@@ -23,7 +23,7 @@ Twork es una web sencilla para que los empleados de una empresa fichen su entrad
 | Publicada en Vercel | https://m04-web-fitxatges.vercel.app |
 
 ## Cómo funciona
-(Secciones, navegación y qué hace el JavaScript.)
+Arriba hay un menú para ir a "Fichar" o a "Información". En "Fichar" el usuario rellena su nombre, su número de empleado, el departamento y si es entrada o salida; todos los campos son obligatorios. Al pulsar "Fichar", el JavaScript evita que la página se recargue, envía los datos con `fetch` a un servidor de pruebas (JSONPlaceholder) y muestra un mensaje de éxito, o uno de error si no se ha podido enviar. En el móvil todo se ve en una columna y en el ordenador las dos secciones salen una al lado de la otra.
 
 ## Uso de la IA
 He usado Claude como tutor durante todo el proyecto. En cada parte (HTML, CSS y JavaScript) me proponía varias opciones de código, yo elegía la que me parecía correcta y luego me explicaba por qué era buena o dónde estaba el fallo. Así he aprendido cosas que no tenía claras, como la diferencia entre `#`, `.` y `:` en CSS, que `display: flex` va en el contenedor o que hay que usar `.value` para leer un campo. Después probada de hacerla yo y la probaba en el navegador.
