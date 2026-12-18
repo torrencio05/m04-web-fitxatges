@@ -1,17 +1,42 @@
 # Web de fitxatges — Endterm M04 (Lenguajes de marcas)
 
 ## De qué va la web
-Es un sistema simple para que los empleados marquen su hora de entrada y salida. Pueden ver su historial de fichajes en una lista clara. También hay un formulario para pedir vacaciones o hacer otras solicitudes.
+Twork es una web sencilla para que los empleados de una empresa fichen su entrada o su salida desde el móvil o el ordenador. Tiene dos partes: "Fichar", con el formulario, e "Información", con una imagen, la tabla de horarios y las normas de fichaje.
 
 ## Tabla de requisitos
-(Se rellena al final: requisito del enunciado · dónde está en la web.)
+| Requisito | Dónde está |
+|---|---|
+| HTML semántico (header, nav, main, section, footer) | `index.html` líneas 11, 13, 20, 21, 52 y 76 |
+| meta charset y viewport | `index.html` líneas 4 y 5 |
+| CSS con reset y variables en :root | `css/styles.css` líneas 1 (`*`) y 7 (`:root`) |
+| Contraste ≥ 4.5 (también en :hover) | Texto #1f2937 sobre blanco; blanco sobre #1e3a8a; `button:hover` blanco sobre #172554 |
+| Mobile-first + @media (min-width: 768px) | `css/styles.css` línea 70 |
+| Flex en el menú (ul) | `css/styles.css` línea 25 (`nav ul`) |
+| Grid con fr | `css/styles.css` línea 73 (`grid-template-columns: 1fr 1fr`) |
+| Formulario: label for/id, name, required, button submit | `index.html` líneas 23–48 |
+| preventDefault | `js/script.js` línea 4 |
+| JS con defer | `index.html` línea 8 |
+| fetch con async/await + try/catch + mensaje de error | `js/script.js` líneas 9–23 |
+| Imagen con alt y ruta relativa | `index.html` línea 54 (`assets/oficina.jpg`) |
+| Bocetos móvil y escritorio | `assets/boceto-movil.png` y `assets/boceto-escritorio.png` |
+| Commits en varios días | 2026-12-12 y 2026-12-18 (no he llegado a 4 días distintos) |
+| Publicada en Vercel | https://m04-web-fitxatges.vercel.app |
 
 ## Cómo funciona
 (Secciones, navegación y qué hace el JavaScript.)
 
 ## Uso de la IA
-He usado a Claude para entender cómo organizar las carpetas del proyecto desde cero. Me ha explicado los pasos básicos para escribir el código sin que me pierda.
+He usado Claude como tutor durante todo el proyecto. En cada parte (HTML, CSS y JavaScript) me proponía varias opciones de código, yo elegía la que me parecía correcta y luego me explicaba por qué era buena o dónde estaba el fallo. Así he aprendido cosas que no tenía claras, como la diferencia entre `#`, `.` y `:` en CSS, que `display: flex` va en el contenedor o que hay que usar `.value` para leer un campo. Después probada de hacerla yo y la probaba en el navegador.
+
+También me ha ayudado en otras partes:
+- El primer esqueleto del HTML (commit del 17/12) lo generó una sesión de IA; después lo sustituí por mi versión.
+- La imagen la generé con IA (FLUX.1 schnell en Hugging Face).
+- Los bocetos los hice a partir de mi diseño, porque en ese momento no tenía material para hacerlos a mano.
+- La tabla de requisitos la me ayudó a completarla  Claude a partir de mi código, y yo la he revisado.
+- Me ayudó a resolver un error al subir los cambios a GitHub y a publicar la web en Vercel.
+
+Los commits son de dos días (12 y 18 de diciembre), no he llegado a los cuatro días que pedía el enunciado.
 
 ## Enlaces
-- Repositorio: 
-- Web publicada (Vercel): 
+- Repositorio: https://github.com/torrencio05/m04-web-fitxatges
+- Web publicada (Vercel): https://m04-web-fitxatges.vercel.app
